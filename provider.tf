@@ -1,3 +1,4 @@
 provider "aws" {
-  region = "us-east-2"
+  region = "eu-west-1"
+  profile = "CloudOps-Test"
 }
